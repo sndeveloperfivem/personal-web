@@ -1,0 +1,14 @@
+{
+  "accounts": [
+    {
+      "email": "anlmiangolarra@gmail.com",
+      "password": "sn0406",
+      "role": "admin"
+    },
+    {
+      "email": "staff@broken.cl",
+      "password": "staff123",
+      "role": "admin"
+    }
+  ]
+}

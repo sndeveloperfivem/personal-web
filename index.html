@@ -1,0 +1,559 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Broken Network - Pagina Oficial</title>
+  
+  <!-- Favicon principal -->
+  <link rel="icon" type="image/png" sizes="32x32" href="img/logosimple.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="img/logosimple.png">
+  
+  <!-- Para iOS/Apple -->
+  <link rel="apple-touch-icon" sizes="180x180" href="img/logosimple.png">
+  
+  <!-- Para Windows/Edge -->
+  <meta name="msapplication-TileImage" content="img/logosimple.png">
+  
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/4c61da12b8.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<!-- Background Effects -->
+<div class="bg-effects">
+  <div class="bg-orb bg-orb-1"></div>
+  <div class="bg-orb bg-orb-2"></div>
+  <div class="bg-orb bg-orb-3"></div>
+  <div class="bg-noise"></div>
+</div>
+
+<!-- ═══ NAVBAR ══════════════════════════════════════════════ -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" data-page="inicio" class="active">Inicio</a>
+    <a href="#" data-page="reglas">Reglas</a>
+    <a href="#" data-page="conocenos">Conócenos</a>
+    <a href="#" data-page="tienda">Tienda</a>
+  </div>
+</nav>
+
+<!-- ═══ PAGE: INICIO ════════════════════════════════════════ -->
+<div id="inicio" class="page active">
+
+  <!-- HERO -->
+  <section class="hero" style="max-width:100%;padding:0;margin:0">
+    <div class="hero-bg"></div>
+    <div class="hero-fade-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-left">
+        <div class="badge-fivem">NETWORK</div>
+        <h1 class="hero-title">EL CAMINO<br><span>LO ELIGES TU.</span></h1>
+        <p class="hero-sub">El 75% del servidor está hecho por nosotros. Seguimos el 100% de las reglas de CFX.re y Rockstar Games.</p>
+        <div class="hero-btns">
+          <a href="#" class="btn-primary" onclick="document.querySelector('[data-page=tienda]').click()">
+            <i class="fa-solid fa-gamepad"></i> Jugar ahora
+          </a>
+          <a href="https://discord.gg/uWg3rUdruD" target="_blank" class="btn-secondary">
+            <i class="fa-brands fa-discord"></i> Discord
+          </a>
+        </div>
+        <div class="server-status">
+  <p>
+    <span id="status-dot" class="dot offline"></span>
+    <strong>Servidor:</strong>&nbsp;
+    <span id="status-text" class="status-badge offline">OFFLINE</span>
+  </p>
+  <p>
+    <strong>Jugadores:</strong>&nbsp;
+    <span id="players-count" style="color:var(--text-muted)">-- / --</span>
+  </p>
+</div>
+      </div>
+      <div class="hero-logo">
+        <img src="img/logo.png" alt="BrokenHood" class="logo-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- NUESTROS SISTEMAS -->
+  <section class="section-fade">
+    <div class="text-center">
+      <div class="section-tag">NUESTROS SISTEMAS</div>
+      <h2 class="section-title">Nuestros sistemas</h2>
+      <p class="section-sub center">Contenido propio, optimizado y conectado para generar rol real.</p>
+    </div>
+    <div class="grid3" style="margin-top:48px">
+      <div class="sistema-card">
+        <div class="sistema-img" style="background:linear-gradient(135deg,#071020,#0d2445)">
+          <span style="font-size:14px;letter-spacing:3px;font-weight:700">MENÚ RADIAL</span>
+        </div>
+        <div class="sistema-body">
+          <h3>Menú radial inteligente</h3>
+          <p>Interacciones contextuales, voz y acciones rápidas en una sola rueda.</p>
+        </div>
+      </div>
+      <div class="sistema-card">
+        <div class="sistema-img"><span style="font-size:18px;font-weight:800;letter-spacing:3px">SISTEMA</span><span style="font-size:13px;letter-spacing:6px">INNOVADOR</span></div>
+        <div class="sistema-body"><h3 style="color:var(--text-muted)">Próximamente</h3><p>Nuevo sistema en desarrollo.</p></div>
+      </div>
+      <div class="sistema-card">
+        <div class="sistema-img"><span style="font-size:18px;font-weight:800;letter-spacing:3px">SISTEMA</span><span style="font-size:13px;letter-spacing:6px">INNOVADOR</span></div>
+        <div class="sistema-body"><h3 style="color:var(--text-muted)">Próximamente</h3><p>Nuevo sistema en desarrollo.</p></div>
+      </div>
+      <div class="sistema-card">
+        <div class="sistema-img"><span style="font-size:18px;font-weight:800;letter-spacing:3px">SISTEMA</span><span style="font-size:13px;letter-spacing:6px">INNOVADOR</span></div>
+        <div class="sistema-body"><h3 style="color:var(--text-muted)">Próximamente</h3><p>Nuevo sistema en desarrollo.</p></div>
+      </div>
+      <div class="sistema-card">
+        <div class="sistema-img"><span style="font-size:18px;font-weight:800;letter-spacing:3px">SISTEMA</span><span style="font-size:13px;letter-spacing:6px">INNOVADOR</span></div>
+        <div class="sistema-body"><h3 style="color:var(--text-muted)">Próximamente</h3><p>Nuevo sistema en desarrollo.</p></div>
+      </div>
+      <div class="sistema-card">
+        <div class="sistema-img"><span style="font-size:18px;font-weight:800;letter-spacing:3px">SISTEMA</span><span style="font-size:13px;letter-spacing:6px">INNOVADOR</span></div>
+        <div class="sistema-body"><h3 style="color:var(--text-muted)">Próximamente</h3><p>Nuevo sistema en desarrollo.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CÓMO UNIRTE -->
+  <section class="section-gradient">
+    <div style="max-width:1160px;margin:0 auto">
+      <div class="text-center">
+        <div class="section-tag">GUÍA RÁPIDA</div>
+        <h2 class="section-title">Cómo unirte</h2>
+        <p class="section-sub center">Entra al servidor en tres pasos simples y empieza tu historia hoy.</p>
+      </div>
+      <div class="steps">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <div class="step-icon"><i class="fa-brands fa-discord"></i></div>
+          <h3>Únete a la comunidad</h3>
+          <p>Accede a Discord, completa la verificación y recibe tu rol.</p>
+          <a href="https://discord.gg/uWg3rUdruD" target="_blank" class="btn-primary" style="font-size:13px;padding:10px 18px">
+            Acceder a Discord <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <div class="step-icon"><i class="fa-solid fa-download"></i></div>
+          <h3>Instala FiveM</h3>
+          <p>Descarga el cliente y deja todo listo para conectarte en segundos.</p>
+          <a href="https://fivem.net" target="_blank" class="btn-primary" style="font-size:13px;padding:10px 18px">
+            Instalar FiveM <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <div class="step-icon"><i class="fa-solid fa-bolt"></i></div>
+          <h3>Empieza a jugar</h3>
+          <p>Conéctate al servidor y vive una experiencia de rol inmersiva.</p>
+          <a href="#" class="btn-primary" style="font-size:13px;padding:10px 18px">
+            Empezar <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LO QUE NOS HACE DIFERENTES -->
+  <section class="section-fade">
+    <div class="text-center">
+      <div class="section-tag">SOBRE BROKEN NET</div>
+      <h2 class="section-title">Lo que nos hace diferentes</h2>
+      <p class="section-sub center">Cada sistema se diseña para sentirse parte del mismo universo. Rendimiento, estética y rol conectados en una sola experiencia.</p>
+    </div>
+    <div class="grid3">
+      <div class="card">
+        <div class="card-icon"><i class="fa-solid fa-bolt"></i></div>
+        <h3>Sistemas propios</h3>
+        <p>Desarrollo interno con optimización real y contenido exclusivo.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <h3>Protección garantizada</h3>
+        <p>Infraestructura enfocada en seguridad y estabilidad 24/7.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><i class="fa-solid fa-users"></i></div>
+        <h3>Staff presente</h3>
+        <p>Soporte activo para ayudarte en todo momento dentro del rol.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISCORD BANNER -->
+  <section>
+    <div class="discord-banner">
+      <div class="discord-banner-left">
+        <i class="fa-brands fa-discord" style="font-size:28px;margin-bottom:10px;display:block;color:#7289da"></i>
+        <h3>Te esperamos en Discord</h3>
+        <p>Entra para soporte, avisos y acceso a whitelist.</p>
+      </div>
+      <a href="https://discord.gg/uWg3rUdruD" target="_blank" class="btn-discord">
+        <i class="fa-brands fa-discord"></i> Ir a Discord <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="img/logo.png" alt="BrokenHood" class="logo-img-sm" style="margin-bottom:16px">
+        <a href="#" class="btn-play-sm" onclick="document.querySelector('[data-page=tienda]').click()">
+          <i class="fa-solid fa-play"></i> Jugar ahora
+        </a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contacto</h4>
+        <p><i class="fa-solid fa-envelope" style="margin-right:6px;color:var(--text-muted)"></i>brokennetwork@gmail.com</p>
+        <div style="margin-top:12px">
+          <button id="openLoginBtn" class="btn-primary" style="font-size:13px;padding:9px 18px">
+            <i class="fa-solid fa-lock"></i> Panel Admin
+          </button>
+        </div>
+      </div>
+      <div class="footer-social">
+        <a href="https://discord.gg/uWg3rUdruD" target="_blank" class="social-btn" title="Discord">
+          <i class="fa-brands fa-discord"></i>
+        </a>
+        <a href="https://youtube.com" target="_blank" class="social-btn" title="YouTube">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+        <a href="https://instagram.com" target="_blank" class="social-btn" title="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Broken Network no esta afiliado con ninguna corporacion que dirige el videojuego de Grand Theft Auto V o Cfx/Fivem.</p>
+      <div class="footer-links">
+        <a href="#">Política de Privacidad</a>
+        <a href="#">Política de Servicio</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- ═══ PAGE: REGLAS ════════════════════════════════════════ -->
+<div id="reglas" class="page">
+  <section class="section-fade">
+    <div class="text-center">
+      <div class="section-tag">REGLAS BROKEN HOOD</div>
+      <h2 class="section-title">Reglas generales del servidor</h2>
+      <p class="section-sub center">Normas base para mantener el rol limpio, justo y divertido para todos.</p>
+    </div>
+    
+    <!-- CONTENEDOR FLEX PARA SIDEBAR + CONTENIDO -->
+    <div class="rules-wrapper">
+      <div class="rules-sidebar" id="rulesSidebar"></div>
+      
+      <!-- NUEVO CONTENEDOR PARA BUSCADOR Y REGLAS -->
+      <div class="rules-area">
+        <!-- BARRA DE BÚSQUEDA -->
+        <div class="rules-search-bar">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="rulesSearchInput" placeholder="Buscar regla (ej: metagaming, robos...)">
+        </div>
+        
+        <div class="rules-content" id="rulesContent"></div>
+      </div>
+    </div>
+    
+  </section>
+</div>
+
+<!-- ═══ PAGE: CONÓCENOS ═════════════════════════════════════ -->
+<div id="conocenos" class="page">
+  <section class="section-fade">
+    <div class="text-center">
+      <div class="section-tag">DIRECCIÓN Y DESARROLLO</div>
+      <h2 class="section-title">Conócenos por dentro</h2>
+      <p class="section-sub center">Somos el equipo que dirige, construye y mantiene la experiencia del servidor. Cada decisión se toma con un objetivo claro: rendimiento, coherencia y rol inmersivo.</p>
+    </div>
+    <div class="team-grid" id="teamGrid"></div>
+  </section>
+</div>
+
+<!-- ═══ PAGE: TIENDA ════════════════════════════════════════ -->
+<div id="tienda" class="page">
+  <section class="section-fade">
+    <div class="shop-header">
+      <div class="section-tag">TIENDA OFICIAL</div>
+      <h2 class="section-title">Tienda Broken Network</h2>
+      <p class="section-sub">Consigue ventajas exclusivas y apoya el desarrollo del servidor.</p>
+      <div class="shop-filters">
+        <button class="filter-btn active" data-filter="Todos">Todos</button>
+        <button class="filter-btn" data-filter="VIP">VIP</button>
+        <button class="filter-btn" data-filter="Dinero">Dinero</button>
+        <button class="filter-btn" data-filter="Cosmético">Cosmético</button>
+        <button class="filter-btn" data-filter="Propiedades">Propiedades</button>
+      </div>
+    </div>
+    <div class="products-grid" id="productsGrid"></div>
+  </section>
+</div>
+
+<!-- ═══ LOGIN MODAL ═════════════════════════════════════════ -->
+<div class="modal-overlay" id="loginModal">
+  <div class="modal-box">
+    <h2>Panel de Admin</h2>
+    <p>Ingresa con tus credenciales de administrador.</p>
+    <form id="loginForm">
+      <div class="form-group">
+        <label>Correo electrónico</label>
+        <input type="email" id="loginEmail" placeholder="brokennetwork@gmail.com" required>
+      </div>
+      <div class="form-group">
+        <label>Contraseña</label>
+        <input type="password" id="loginPass" placeholder="••••••••" required>
+      </div>
+      <div class="modal-error" id="loginError"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn-close-modal" id="closeLoginBtn">Cancelar</button>
+        <button type="submit" class="btn-primary" style="flex:1">
+          Entrar <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ═══ PRODUCT MODAL ═══════════════════════════════════════ -->
+<div class="modal-overlay" id="productModal">
+  <div class="modal-box" style="max-width:500px">
+    <h2 id="productModalTitle">Nuevo Producto</h2>
+    <p>Rellena los datos del producto.</p>
+    <form id="productForm">
+      <input type="hidden" id="editProductId">
+      <div class="form-group"><label>Nombre</label><input type="text" id="editProductName" placeholder="Nombre del producto" required></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+        <div class="form-group">
+          <label>Categoría</label>
+          <select id="editProductCategory">
+            <option value="VIP">VIP</option>
+            <option value="Dinero">Dinero</option>
+            <option value="Cosmético">Cosmético</option>
+            <option value="Propiedades">Propiedades</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Precio (€)</label><input type="number" id="editProductPrice" placeholder="9.99" step="0.01" min="0" required></div>
+      </div>
+      <div class="form-group"><label>Badge (opcional)</label><input type="text" id="editProductBadge" placeholder="Popular, Oferta, Limitado..."></div>
+      <div class="form-group"><label>URL de imagen</label><input type="text" id="editProductImage" placeholder="https://..."></div>
+      <div class="form-group"><label>Descripción</label><textarea id="editProductDesc" placeholder="Descripción..." required></textarea></div>
+      <div class="modal-footer">
+        <button type="button" class="btn-close-modal" id="closeProductModal">Cancelar</button>
+        <button type="submit" class="btn-primary" style="flex:1">
+          Guardar <i class="fa-solid fa-check"></i>
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ═══ ACCOUNT MODAL ═══════════════════════════════════════ -->
+<div class="modal-overlay" id="accountModal">
+  <div class="modal-box">
+    <h2>Nueva Cuenta Admin</h2>
+    <p>Agrega una nueva cuenta con acceso al panel.</p>
+    <form id="accountForm">
+      <div class="form-group"><label>Correo electrónico</label><input type="email" id="newAccountEmail" placeholder="nuevo@gmail.com" required></div>
+      <div class="form-group"><label>Contraseña</label><input type="password" id="newAccountPass" placeholder="••••••••" minlength="6" required></div>
+      <div class="modal-error" id="newAccountError"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn-close-modal" id="closeAccountModal">Cancelar</button>
+        <button type="submit" class="btn-primary" style="flex:1">
+          Crear cuenta <i class="fa-solid fa-plus"></i>
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ═══ SECTION MODAL (rules admin) ════════════════════════ -->
+<div class="modal-overlay" id="sectionModal">
+  <div class="modal-box">
+    <h2 id="sectionModalTitle">Nueva Sección</h2>
+    <p>Define el título e introducción de la sección de normativas.</p>
+    <form id="sectionForm">
+      <input type="hidden" id="editSectionIdx">
+      <div class="form-group"><label>Título de la sección</label><input type="text" id="editSectionTitle" placeholder="Ej: Normativa Vehículos" required></div>
+      <div class="form-group"><label>Introducción</label><textarea id="editSectionIntro" placeholder="Texto introductorio de la sección..." required></textarea></div>
+      <div class="modal-footer">
+        <button type="button" class="btn-close-modal" id="closeSectionModal">Cancelar</button>
+        <button type="submit" class="btn-primary" style="flex:1">
+          Guardar <i class="fa-solid fa-check"></i>
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ═══ RULE MODAL (add/edit rule) ═════════════════════════ -->
+<div class="modal-overlay" id="ruleModal">
+  <div class="modal-box">
+    <h2 id="ruleModalTitle">Nueva Regla</h2>
+    <p>Define el título y contenido de la regla.</p>
+    <form id="ruleForm">
+      <div class="form-group"><label>Título</label><input type="text" id="editRuleTitle" placeholder="Ej: Cortesía Común" required></div>
+      <div class="form-group"><label>Contenido</label><textarea id="editRuleContent" placeholder="Descripción detallada de la regla..." style="min-height:110px" required></textarea></div>
+      <div class="modal-footer">
+        <button type="button" class="btn-close-modal" id="closeRuleModal">Cancelar</button>
+        <button type="submit" class="btn-primary" style="flex:1">
+          Guardar <i class="fa-solid fa-check"></i>
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ═══ TEAM MEMBER MODAL ═══════════════════════════════════ -->
+<div class="modal-overlay" id="teamModal">
+  <div class="modal-box" style="max-width:520px">
+    <h2 id="teamModalTitle">Nuevo Miembro</h2>
+    <p>Añade un nuevo integrante al equipo visible en "Conócenos".</p>
+    <form id="teamForm">
+      <input type="hidden" id="editTeamId">
+      
+      <div class="form-group">
+        <label>Nombre</label>
+        <input type="text" id="editTeamName" placeholder="Ej: PringlesSr" required>
+      </div>
+      
+      <div class="form-group">
+        <label>Handle / Usuario</label>
+        <input type="text" id="editTeamHandle" placeholder="Ej: @pringles_sr">
+      </div>
+      
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+        <div class="form-group">
+          <label>URL de Foto de Perfil</label>
+          <input type="text" id="editTeamImage" placeholder="https://...">
+        </div>
+        <div class="form-group">
+          <label>Iniciales (sin foto)</label>
+          <input type="text" id="editTeamInitials" placeholder="PS" maxlength="2">
+        </div>
+      </div>
+      
+      <div class="form-group">
+        <label>Descripción / Bio</label>
+        <textarea id="editTeamBio" placeholder="Breve descripción del rol y responsabilidades..." style="min-height:80px" required></textarea>
+      </div>
+      
+      <div class="form-group">
+        <label>Roles / Tags</label>
+        <div class="tags-selector" id="tagsSelector">
+          <!-- Tags predefinidos -->
+        </div>
+        <div class="custom-tag-input" style="margin-top:10px">
+          <input type="text" id="customTagInput" placeholder="Añadir rol personalizado..." style="font-size:13px;padding:10px 14px">
+          <button type="button" class="btn-add-tag" id="addCustomTagBtn">
+            <i class="fa-solid fa-plus"></i>
+          </button>
+        </div>
+        <div class="selected-tags" id="selectedTags" style="margin-top:12px"></div>
+      </div>
+      
+      <div class="modal-footer">
+        <button type="button" class="btn-close-modal" id="closeTeamModal">Cancelar</button>
+        <button type="submit" class="btn-primary" style="flex:1">
+          Guardar <i class="fa-solid fa-check"></i>
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ═══ ADMIN PANEL ══════════════════════════════════════════ -->
+<div class="admin-overlay" id="adminOverlay">
+  <div class="admin-topbar">
+    <h1><img src="img/logo.png" alt="BrokenHood" style="height:32px;vertical-align:middle;margin-right:10px"> — Admin</h1>
+    <button class="btn-logout" id="adminLogout">
+      <i class="fa-solid fa-right-from-bracket"></i> Cerrar sesión
+    </button>
+  </div>
+  <div class="admin-body">
+    <div class="admin-sidebar">
+  <button class="admin-nav-item active" data-section="products">
+    <i class="fa-solid fa-box"></i> Productos
+  </button>
+  <button class="admin-nav-item" data-section="rules">
+    <i class="fa-solid fa-scale-balanced"></i> Normativas
+  </button>
+  <button class="admin-nav-item" data-section="team">
+    <i class="fa-solid fa-users"></i> Equipo
+  </button>
+  <button class="admin-nav-item" data-section="accounts">
+    <i class="fa-solid fa-user-shield"></i> Cuentas
+  </button>
+</div>
+    <div class="admin-main">
+      <!-- TEAM -->
+<div id="admin-team" class="admin-section">
+  <h2>Gestión del Equipo</h2>
+  <div id="adminTeamSuccess" class="alert-success"></div>
+  <div class="admin-toolbar">
+    <button class="btn-add" id="addTeamBtn">
+      <i class="fa-solid fa-user-plus"></i> Nuevo miembro
+    </button>
+  </div>
+  <table class="admin-table">
+    <thead>
+      <tr>
+        <th>FOTO</th><th>NOMBRE</th><th>HANDLE</th><th>ROLES</th><th>ACCIONES</th>
+      </tr>
+    </thead>
+    <tbody id="adminTeamTbody"></tbody>
+  </table>
+</div>
+      <!-- PRODUCTS -->
+      <div id="admin-products" class="admin-section active">
+        <h2>Gestión de Productos</h2>
+        <div id="adminProductSuccess" class="alert-success"></div>
+        <div class="admin-toolbar">
+          <button class="btn-add" id="addProductBtn">
+            <i class="fa-solid fa-plus"></i> Nuevo producto
+          </button>
+        </div>
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>IMAGEN</th><th>NOMBRE</th><th>CATEGORÍA</th><th>PRECIO</th><th>BADGE</th><th>ACCIONES</th>
+            </tr>
+          </thead>
+          <tbody id="adminProductsTbody"></tbody>
+        </table>
+      </div>
+
+      <!-- RULES -->
+      <div id="admin-rules" class="admin-section">
+        <h2>Gestión de Normativas</h2>
+        <div id="adminRulesSuccess" class="alert-success"></div>
+        <div class="admin-toolbar">
+          <button class="btn-add" id="addSectionBtn">
+            <i class="fa-solid fa-plus"></i> Nueva sección
+          </button>
+        </div>
+        <div id="adminRulesSections" class="sections-list-admin"></div>
+      </div>
+
+      <!-- ACCOUNTS -->
+      <div id="admin-accounts" class="admin-section">
+        <h2>Gestión de Cuentas</h2>
+        <div id="adminAccountSuccess" class="alert-success"></div>
+        <div class="admin-toolbar">
+          <button class="btn-add" id="addAccountBtn">
+            <i class="fa-solid fa-user-plus"></i> Nueva cuenta
+          </button>
+        </div>
+        <div class="accounts-list" id="adminAccountsList"></div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

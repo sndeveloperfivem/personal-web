@@ -1,0 +1,58 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "VIP Starter",
+      "description": "Acceso a zonas exclusivas, skin especial y 5000 GTA$ de inicio.",
+      "price": 4.99,
+      "image": "https://placehold.co/400x220/1a2a4a/00aaff?text=VIP+Starter",
+      "badge": "Popular",
+      "category": "VIP"
+    },
+    {
+      "id": "2",
+      "name": "VIP Gold",
+      "description": "Todo lo del VIP Starter más garage privado, vehículo exclusivo y prioridad en whitelist.",
+      "price": 9.99,
+      "image": "https://placehold.co/400x220/1a2a4a/ffd700?text=VIP+Gold",
+      "badge": "Recomendado",
+      "category": "VIP"
+    },
+    {
+      "id": "3",
+      "name": "Pack Dinero x50k",
+      "description": "50,000 GTA$ directamente a tu cuenta bancaria dentro del servidor.",
+      "price": 2.99,
+      "image": "https://placehold.co/400x220/1a2a4a/00ff88?text=50K+GTA%24",
+      "badge": "",
+      "category": "Dinero"
+    },
+    {
+      "id": "4",
+      "name": "Pack Dinero x150k",
+      "description": "150,000 GTA$ directamente a tu cuenta bancaria dentro del servidor.",
+      "price": 6.99,
+      "image": "https://placehold.co/400x220/1a2a4a/00ff88?text=150K+GTA%24",
+      "badge": "Oferta",
+      "category": "Dinero"
+    },
+    {
+      "id": "5",
+      "name": "Skin Exclusivo",
+      "description": "Skin personalizado único disponible solo para compradores. Diferénciate del resto.",
+      "price": 3.99,
+      "image": "https://placehold.co/400x220/1a2a4a/ff6644?text=Skin+Exclusivo",
+      "badge": "Limitado",
+      "category": "Cosmético"
+    },
+    {
+      "id": "6",
+      "name": "Casa Premium",
+      "description": "Propiedad privada en zona residencial de lujo con garage para 3 vehículos.",
+      "price": 12.99,
+      "image": "https://placehold.co/400x220/1a2a4a/aa44ff?text=Casa+Premium",
+      "badge": "",
+      "category": "Propiedades"
+    }
+  ]
+}

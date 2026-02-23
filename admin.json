@@ -1,0 +1,23 @@
+{
+  "team": [
+    {
+      "id": "t1",
+      "name": "PringlesSr",
+      "handle": "@pringles_sr",
+      "bio": "Director del equipo de administración y coordinador general del apartado policial del servidor.",
+      "tags": ["Socio Fundador", "Director Staff", "Game Master"],
+      "image": "",
+      "initials": "PS"
+    },
+    {
+      "id": "t2",
+      "name": "Freeze",
+      "handle": "@freezql",
+      "bio": "Director del equipo de administración, responsable de la coordinación de emprendimientos dentro del servidor.",
+      "tags": ["Socio Fundador", "Community Manager"],
+      "image": "",
+      "initials": "FZ"
+    }
+  ]
+  
+}
